@@ -1,6 +1,6 @@
 import {
   connect,
-  IntentCtx,
+  ManualFieldExtensionsCtx,
   OnBootCtx,
   RenderFieldExtensionCtx,
 } from "datocms-plugin-sdk";
@@ -9,7 +9,7 @@ import "datocms-react-ui/styles.css";
 import FontAwesomePicker from "./components/FontAwesomePicker";
 
 connect({
-  manualFieldExtensions(ctx: IntentCtx) {
+  manualFieldExtensions(ctx: ManualFieldExtensionsCtx) {
     return [
       {
         id: "fontawesome",

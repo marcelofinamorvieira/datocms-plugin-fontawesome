@@ -170,7 +170,7 @@ const FontAwesomePicker: FC<Props> = ({ ctx }) => {
                   disabled={currentPage === 1}
                   className="btn"
                   style={{
-                    background: ctx?.theme.primaryColor || "black",
+                    background: ctx?.theme.primaryColor || "var(--color--stacked--surface)",
                   }}
                 >
                   <FontAwesomeIcon icon={faSolid.faAngleDoubleLeft} />
@@ -180,7 +180,7 @@ const FontAwesomePicker: FC<Props> = ({ ctx }) => {
                   disabled={currentPage === 1}
                   className="btn"
                   style={{
-                    background: ctx?.theme.primaryColor || "black",
+                    background: ctx?.theme.primaryColor || "var(--color--stacked--surface)",
                   }}
                 >
                   <FontAwesomeIcon icon={faSolid.faAngleLeft} />
@@ -190,7 +190,7 @@ const FontAwesomePicker: FC<Props> = ({ ctx }) => {
                   onClick={() => setCurrentPage((s) => s + 1)}
                   className="btn"
                   style={{
-                    background: ctx?.theme.primaryColor || "black",
+                    background: ctx?.theme.primaryColor || "var(--color--stacked--surface)",
                   }}
                 >
                   <FontAwesomeIcon icon={faSolid.faAngleRight} />
@@ -200,7 +200,7 @@ const FontAwesomePicker: FC<Props> = ({ ctx }) => {
                   onClick={() => setCurrentPage(totalPages)}
                   className="btn"
                   style={{
-                    background: ctx?.theme.primaryColor || "black",
+                    background: ctx?.theme.primaryColor || "var(--color--stacked--surface)",
                   }}
                 >
                   <FontAwesomeIcon icon={faSolid.faAngleDoubleRight} />
